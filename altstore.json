@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.13.0",
+          "buildVersion": "20",
+          "date": "2026-12-01T08:34:54.480Z",
+          "localizedDescription": "美股夜盘可看：美股处于夜盘时，市场状态胶囊显示「夜盘」（假日当晚同样适用）；持仓列表与单只详情在夜盘、盘前、盘后多一行参考价，显示价格、相对上一常规收盘的涨跌幅和报价时间，并注明不计入今日盈亏。需配合 Argus 后端新版使用。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-fb7245a.ipa",
+          "size": 5701967,
+          "sha256": "a3413ef3028f1b37229a4e754fc5cb78d666e4bf6817618d5c8c404b83cf5d82",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.12.0",
           "buildVersion": "19",
           "date": "2026-12-01T02:41:53.495Z",
