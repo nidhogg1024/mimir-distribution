@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.12.0",
+          "buildVersion": "19",
+          "date": "2026-12-01T02:41:53.495Z",
+          "localizedDescription": "知识库新增「观点」分类与分段：自由讨论里形成的个人观点单独归类，用引号气泡图标和「观点」标签显示，不再混在「概念」里；知识库分段变为 全部 / 概念 / 阅读 / 观点 / 我记下的，「观点」分段有自己的空状态提示。需配合 Neuron 后端新版使用。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-499665b.ipa",
+          "size": 5672471,
+          "sha256": "c2331f2382b1ab334413133bbbc8e6b902d5b7ea62b5465e4905be3979bd684f",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.11.0",
           "buildVersion": "18",
           "date": "2026-11-26T18:13:57.284Z",
