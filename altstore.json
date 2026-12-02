@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.14.0",
+          "buildVersion": "22",
+          "date": "2026-12-02T13:50:36.756Z",
+          "localizedDescription": "新增盈亏日历：持仓页和侧边栏多了「盈亏日历」入口，按月看每天赚亏（红盈绿亏，金额越大颜色越深），顶部是本月累计、同期沪深300 / 标普500 涨跌、盈亏天数和最好最差一天；下方是本月个股贡献，可切热力图或列表。口径为收盘持仓 ×（收盘 − 昨收），不含当天买卖差价、分红和费用。需配合 Argus 后端新版使用。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-303397e.ipa",
+          "size": 5843528,
+          "sha256": "27c9f57cb4c20f8fccf4f560329a07575bb5cd94b97e0b289a91a7a7cb0a4eac",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.13.1",
           "buildVersion": "21",
           "date": "2026-12-02T04:01:26.000Z",
