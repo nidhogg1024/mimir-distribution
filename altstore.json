@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.13.1",
+          "buildVersion": "21",
+          "date": "2026-12-02T04:01:26.000Z",
+          "localizedDescription": "两个助手的对话不再互相跳转：投资助手回答下方去掉「存到知识」「去 Neuron 学」，知识助手回答下方去掉「转给 Argus」；知识助手的「接着想」「认真学这个」保留。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-ed2f3f0.ipa",
+          "size": 5693804,
+          "sha256": "516b0d6324dacd3cd03de40c2087501562f93e061a52523bd5381e534670114f",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.13.0",
           "buildVersion": "20",
           "date": "2026-12-01T08:34:54.480Z",
