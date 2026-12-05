@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.16.0",
+          "buildVersion": "24",
+          "date": "2026-12-05T19:53:35.000Z",
+          "localizedDescription": "记账大更新：分类改成两级（比如 餐饮 → 早餐/午餐/外卖/咖啡），每个都有自己的图标；新增付款来源，可以记清楚是微信、支付宝还是哪张卡付的（比如 支付宝 → 招行卡）。重做记一笔页面，支持转账（从哪到哪）和关联原消费的退款。记账首页和设置里新增「分类管理」「账户管理」，可以增删改、归档、拖动排序、换图标颜色。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-5066af8.ipa",
+          "size": 7608962,
+          "sha256": "05d9e688cb8057b33c9232e0212cb2a34784a076dfe7bb63af43b07d377df464",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.15.0",
           "buildVersion": "23",
           "date": "2026-12-05T17:39:09.000Z",
