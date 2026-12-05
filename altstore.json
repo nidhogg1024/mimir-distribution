@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.15.0",
+          "buildVersion": "23",
+          "date": "2026-12-05T17:39:09.000Z",
+          "localizedDescription": "新增「记账」：首页切到记账即可记一笔、看账本和统计。可以给每个月设一个总预算，首页直接看到已经花了多少、还剩多少。每周日晚上 8 点自动出一份周报，讲清楚钱花在哪、预算还剩多少、平均每天还能花多少，以及跟最近几周比多花还是少花，并给出能省钱的地方，Bark 会推送提醒。需在设置里填写记账服务地址和设备令牌。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-97d92b3.ipa",
+          "size": 7130564,
+          "sha256": "4c5f1905ec57cb226bb562d89964f964f87a5bcd76f8eb7852f9eb913f853fa9",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.14.0",
           "buildVersion": "22",
           "date": "2026-12-02T13:50:36.756Z",
