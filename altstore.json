@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.17.0",
+          "buildVersion": "25",
+          "date": "2026-12-08T09:28:47.000Z",
+          "localizedDescription": "记账新增 AI 助手（iOS 与 Mac 同步）：账本底部接入统一对话框，支持一句话记账、查账、改预算，也支持一次上传多张截图或 CSV/XLSX/DOCX/PDF/TXT/Markdown/JSON 账单文件批量识别，逐笔核对或一键「全部确认」，支持微调与撤销。投资新增定投「和 Argus 定投 / 对话调整」、盈亏日历点选交易日「问 Argus 复盘」、持仓快捷「问 Argus」；Mac 桌面版升级浅色沉浸外观与侧栏体验。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-9e17f92.ipa",
+          "size": 7903909,
+          "sha256": "0f1d444ff72eda991c17bed6d835d4e4a82f87f68b7136b458e8d67b693e932f",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.16.0",
           "buildVersion": "24",
           "date": "2026-12-05T19:53:35.000Z",
