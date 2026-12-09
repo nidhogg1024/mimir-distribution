@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.19.0",
+          "buildVersion": "27",
+          "date": "2026-12-09T17:57:59.103Z",
+          "localizedDescription": "知识助手直答与交互升级：新增 Siri/快捷指令「问 Neuron」入口、输入框语音听写（支持设备端识别）；配合后端关闭普通回答自动整理并改回显式保存，优化知识页与对话内回执、状态展示；包含桌面版公网远程连接支持。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-99adfec.ipa",
+          "size": 7944896,
+          "sha256": "ce09890180dc9c7dc3e79ebe2dde16d13c23e1a60bdf202fae8336fc5ffec736",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.17.0",
           "buildVersion": "25",
           "date": "2026-12-08T09:28:47.000Z",
