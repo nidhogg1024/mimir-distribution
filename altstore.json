@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.21.0",
+          "buildVersion": "30",
+          "date": "2026-12-10T18:04:48.767Z",
+          "localizedDescription": "回答过程时间线：每一步显示「动作 · 对象」（如「阅读网页 · 文章标题」「搜索 · 关键词」），同一对象的重复动作合并为一行并标注次数，按类型显示图标；正文开始输出后步骤区自动收起；打开历史对话也能回看当时的过程。需配合新版 Neuron 后端。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-4026853.ipa",
+          "size": 7966834,
+          "sha256": "79516adadc4b37455dc703c98b48aaf449d3e1b3db9636895fc66fb191a16a42",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.20.0",
           "buildVersion": "29",
           "date": "2026-12-10T08:53:51.381Z",
