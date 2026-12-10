@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.20.0",
+          "buildVersion": "29",
+          "date": "2026-12-10T08:53:51.381Z",
+          "localizedDescription": "双端重构模型选择器：新增顶部按来源分组页签与跨来源全局搜索，macOS 改为输入框模型按钮上方轻浮层 Popover 并支持键盘方向键选择，iOS 保持底部抽屉并固定底部推理强度区；精简移除速度档与「默认」推理占位，推理强度直接展示原生首字母大写的英文级别（Low / Medium / High 等）。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-632d9a6.ipa",
+          "size": 7958747,
+          "sha256": "6b680db010d8f2353149285ad08079fcb3f1e4a0e4a8c958894e357382b2d1b7",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.19.0",
           "buildVersion": "27",
           "date": "2026-12-09T17:57:59.103Z",
