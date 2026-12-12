@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.22.0",
+          "buildVersion": "31",
+          "date": "2026-12-12T09:06:29.756Z",
+          "localizedDescription": "记账新增统一「待核销」挂账池（iOS 与 Mac 同步）：统一管理商家金额储值、次卡、囤团购券与垫付，账本页折叠卡片一眼查看各家剩余余额/份数、去哪截图入口与到期日，支持按截图剩余余额自动反算消费、次卡/囤券按份数均摊核销、过期退券收回及已有支出「转为待核销」；AI 记账助手新增储值/次卡/囤券提案与余额截图自动算差额，并增加跨账单/同月已有账目确定性疑似重复警示（「全部确认」自动跳过疑似重复项）。需配合新版 ledger-service 后端。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-dfd591b.ipa",
+          "size": 8243651,
+          "sha256": "3d4552f5c5ae3f4d7fa400b67fdd096fb810e3d128504ce8a13cfb325fa9cbae",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.21.0",
           "buildVersion": "30",
           "date": "2026-12-10T18:04:48.767Z",
