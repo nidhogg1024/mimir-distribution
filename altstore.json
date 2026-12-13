@@ -7,10 +7,20 @@
       "name": "Mimir",
       "bundleIdentifier": "top.nidhogglab.mimir",
       "developerName": "nidhogg1024",
-      "localizedDescription": "在 iPhone 上使用投资（Argus）、知识（Neuron）、记账（Ledger）三个助手。",
+      "localizedDescription": "在 iPhone 上使用投资（Argus）、知识（Neuron）和记账（Flux）三个助手。",
       "iconURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/icon.png",
       "category": "productivity",
       "versions": [
+        {
+          "version": "3.0.0",
+          "buildVersion": "34",
+          "date": "2026-12-13T18:22:29.768Z",
+          "localizedDescription": "三大空间和设置页焕新，新增可交互的知识星云、复述练习与对话公式。统一连接下可在设置里切换新对话及后台模型。Flux 支持明确的当日单笔文字收支自动入账，符合条件时可在 24 小时内撤销。旧版直连继续可用，迁移前请准备统一地址、设备令牌及 Access 凭据。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-c983a7d.ipa",
+          "size": 4213283,
+          "sha256": "71b8565dd92d9c1b700af412642e4e79b50c96fdc2efbf56b60f9e9e5decade8",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.1",
           "buildVersion": "33",
