@@ -7,10 +7,20 @@
       "name": "Mimir",
       "bundleIdentifier": "top.nidhogglab.mimir",
       "developerName": "nidhogg1024",
-      "localizedDescription": "在 iPhone 上使用 Argus 和 Neuron。",
+      "localizedDescription": "在 iPhone 上使用投资（Argus）、知识（Neuron）、记账（Ledger）三个助手。",
       "iconURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/icon.png",
       "category": "productivity",
       "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "32",
+          "date": "2026-12-13T03:26:26.000Z",
+          "localizedDescription": "Mimir v2：TypeScript 跨端重写，三个助手互相隔离。投资以定投为先，展示最近行情和最近发生了什么；知识支持贴链接讨论，并自动关联上次聊过的内容；记账支持 AI 整批补账，防止漏记和重复记账。升级后需要在「设置」里重新填写各后端的地址、设备令牌和 Cloudflare Access；旧版的分享扩展已移除。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-8b64beb.ipa",
+          "size": 2013635,
+          "sha256": "31bf68f876a46a0c2dd75da29bed23747852159148a78dc584f6f2532ce7e72f",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.22.0",
           "buildVersion": "31",
@@ -305,8 +315,8 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSCameraUsageDescription": "拍照添加到对话。",
-          "NSPhotoLibraryUsageDescription": "选择券商截图同步持仓，或把图片发给助手。"
+          "NSCameraUsageDescription": "拍照添加到对话或记账。",
+          "NSPhotoLibraryUsageDescription": "选择截图或图片发给助手。"
         }
       }
     }
