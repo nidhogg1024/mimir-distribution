@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.0.1",
+          "buildVersion": "33",
+          "date": "2026-12-13T11:17:31.000Z",
+          "localizedDescription": "手机端恢复 1.22 原生版布局：圆形按钮与胶囊模块切换、大标题、彩色快捷入口（持仓 自选 定投 报告 异动）、白底浅灰卡片，建议与输入框贴底；记账恢复自带的账本 / 统计 / 分析底部 Tab、按天分组明细与管理菜单。本轮的定投优先、最近发生了什么、记得上次聊过、整批补账都保留。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-15e1d87.ipa",
+          "size": 2021539,
+          "sha256": "8907ea3e6e3fda1935078face94e66f61cfeea95caec4dd4b892c71df4117583",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.0.0",
           "buildVersion": "32",
           "date": "2026-12-13T03:26:26.000Z",
