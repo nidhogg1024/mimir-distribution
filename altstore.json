@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "3.0.2",
+          "buildVersion": "36",
+          "date": "2026-12-14T06:08:55.000Z",
+          "localizedDescription": "投资总览改为图表优先：今日盈亏贡献、大盘涨跌分布与两市成交额、估值温度、市场和风格占比一眼可读；新增 A 股大盘页，展示主要指数、涨跌家数、涨停跌停和成交额。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-279d1d6.ipa",
+          "size": 4217034,
+          "sha256": "b9060ce141cb445560c8d7c5f5bb0d27776a6979199419e0f4a2c15de02217ea",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.1",
           "buildVersion": "35",
           "date": "2026-12-14T04:28:19.000Z",
