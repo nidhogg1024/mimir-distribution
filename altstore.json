@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "3.0.1",
+          "buildVersion": "35",
+          "date": "2026-12-14T04:28:19.000Z",
+          "localizedDescription": "投资概览的区间累计盈亏图始终显示零线，并直接标出区间最高、最低点金额；打开模型选择时不再自动弹出键盘。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-241d074.ipa",
+          "size": 4213897,
+          "sha256": "684dbc33a61bf2129808232ad6174175dfe88e23e3dc1d00c94363b929d2b26d",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.0",
           "buildVersion": "34",
           "date": "2026-12-13T18:22:29.768Z",
