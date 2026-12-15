@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "3.1.0",
+          "buildVersion": "37",
+          "date": "2026-12-15T16:04:20.769Z",
+          "localizedDescription": "Neuron 首页可直接提问，轻点 3D 大脑展开知识地图。Flux 随手记固定在账本底部，方便边翻明细边记账。Argus 投资总览加入每日变化的水墨远山和日报入口，支持查看区间盈亏与估值详情。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-73cf999.ipa",
+          "size": 4233415,
+          "sha256": "9ee422d8f6fe3983941ebefe8197b7be25fc1d11f13a4f84c246cc803569836e",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.2",
           "buildVersion": "36",
           "date": "2026-12-14T06:08:55.000Z",
