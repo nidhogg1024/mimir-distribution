@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "3.3.0",
+          "buildVersion": "39",
+          "date": "2026-12-15T18:04:35.790Z",
+          "localizedDescription": "统一对话输入与模型选择，知识库和知识地图支持引用提问，个人记忆支持归档。自选股独立展示，恢复个股贡献热力图，组合移除定投摘要。随手记支持识别餐次和商户并补齐分类。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-6bd7ed1.ipa",
+          "size": 4245767,
+          "sha256": "74c6f795001e3e6c6ad5a5910f5ae03b274c8d7ae57347cc1658b6840103d66a",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.2.0",
           "buildVersion": "38",
           "date": "2026-12-15T17:21:48.448Z",
