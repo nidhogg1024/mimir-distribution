@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "3.2.0",
+          "buildVersion": "38",
+          "date": "2026-12-15T17:21:48.448Z",
+          "localizedDescription": "组合和持仓自动跟随交易时段，支持手动选市。大盘前移，今日贡献直接显示净额和个股涨跌幅，持仓可同时查看现价、盈亏和收益率。优化投资、知识地图和账本的缓存与返回体验，移除持仓核对提醒和重复明细。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-1691bc2.ipa",
+          "size": 4234687,
+          "sha256": "c915bf7409fd9657bfb62b3edbc735cbbda560935f45896ad1c1083b63dd9251",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.1.0",
           "buildVersion": "37",
           "date": "2026-12-15T16:04:20.769Z",
