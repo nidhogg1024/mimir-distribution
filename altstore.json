@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "3.4.0",
+          "buildVersion": "40",
+          "date": "2026-12-15T19:23:45.389Z",
+          "localizedDescription": "首次支持 iOS 和 Mac 应用内热更新，可在「关于 Mimir」检查更新。修复今日盈亏跳转、知识改名和键盘遮挡，优化详情返回、对话草稿、快捷键及加载失败提示。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-b85cfa3.ipa",
+          "size": 4307000,
+          "sha256": "fcdf4ea2415cf2f23c2430223bd44dbcb17fa8055a37594bfcc183d5464dba25",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.3.0",
           "buildVersion": "39",
           "date": "2026-12-15T18:04:35.790Z",
