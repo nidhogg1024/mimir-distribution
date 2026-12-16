@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "3.4.1",
+          "buildVersion": "41",
+          "date": "2026-12-16T03:30:04.036Z",
+          "localizedDescription": "优化键盘弹出和收起动画，减少聊天、弹窗和记账输入时的页面跳动，修复底栏切换时输入框先下移的问题。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-6d8d81f.ipa",
+          "size": 4308625,
+          "sha256": "260c3ed3792d6988e05a9acbcf8285cad0c881e3ae85b1b63c3f5ff7c820d551",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.4.0",
           "buildVersion": "40",
           "date": "2026-12-15T19:23:45.389Z",
