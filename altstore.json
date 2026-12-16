@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "3.4.3",
+          "buildVersion": "42",
+          "date": "2026-12-16T15:42:26.672Z",
+          "localizedDescription": "账单导入支持一次选择最多 200 张截图，自动分批上传，网络中断可继续。新增双端更新提醒，Mac 可重启并更新，iOS 可在应用内立即更新。修复投资助手顺带提及标的时误展示持仓总览。本次需安装完整客户端。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-d074312.ipa",
+          "size": 4312992,
+          "sha256": "49b8fe574d3b0aa591441a099828e6743ce7d480daf529fe2b3b8c1cd18e4540",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.4.1",
           "buildVersion": "41",
           "date": "2026-12-16T03:30:04.036Z",
