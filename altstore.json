@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "3.4.17",
+          "buildVersion": "43",
+          "date": "2026-12-20T12:27:31.000Z",
+          "localizedDescription": "点「立即更新」不再闪白屏，换好新版本后才淡出；更新后第一次打开会提示「已更新到 X」，可查看这次更新了什么。包含 3.4.4 以来的所有改动。本次需安装完整客户端。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-ad3c5a8.ipa",
+          "size": 4349490,
+          "sha256": "4fedc8713ac11aa9035b47c75b8a01eae1fadc7e857fdce028130bdc563ae51f",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.4.3",
           "buildVersion": "42",
           "date": "2026-12-16T15:42:26.672Z",
