@@ -1,16 +1,26 @@
 {
-  "name": "Mimir",
+  "name": "Mira",
   "identifier": "top.nidhogglab.mimir.distribution",
   "iconURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/icon.png",
   "apps": [
     {
-      "name": "Mimir",
+      "name": "Mira",
       "bundleIdentifier": "top.nidhogglab.mimir",
       "developerName": "nidhogg1024",
-      "localizedDescription": "在 iPhone 上使用投资（Argus）、知识（Neuron）和记账（Flux）三个助手。",
+      "localizedDescription": "与 Mira 对话、管理知识、记录收支和查看投资。复杂任务可以手动切到任务模式。",
       "iconURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/icon.png",
       "category": "productivity",
       "versions": [
+        {
+          "version": "4.0.0",
+          "buildVersion": "44",
+          "date": "2026-12-28T13:03:50.453Z",
+          "localizedDescription": "Mimir 更名为 Mira，换上了小猫图标。一个入口就能讨论问题、整理知识、记账和查看持仓，原来的三个专业页面都保留。对话和任务由你手动选择，可以在消息中心查看进度、管理记忆与提醒。改进了输入、返回、刷新和账单确认，升级时会核对断网前的随手记回执。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-ea88059.ipa",
+          "size": 6572839,
+          "sha256": "31ed1469c840edcb9c1144b2e59efb033db7792010bf7f78f83af4b69713ae65",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "3.4.17",
           "buildVersion": "43",
