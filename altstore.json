@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "4.2.0",
+          "buildVersion": "45",
+          "date": "2026-12-29T11:52:02.659Z",
+          "localizedDescription": "首页优先展示到期提醒、待确认事项和任务结果。在「进行中」管理长期计划，关联讨论、约定和资料，换设备也能接着做。知识库增加成果、收藏和后台研究。可核对疑似固定扣款、查看公告对定投的影响，或暂停同类建议。优化 Mac 和 iPhone 的深色模式、长文阅读及断网重试。iPhone 请通过 SideStore 更新完整包。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-e0aaa2e.ipa",
+          "size": 6594275,
+          "sha256": "531d500361c7bc51920e17885a1a30ecc090f663ec7d6004161c09984e66540c",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "4.0.0",
           "buildVersion": "44",
           "date": "2026-12-28T13:03:50.453Z",
