@@ -12,6 +12,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "4.3.0",
+          "buildVersion": "46",
+          "date": "2026-12-30T03:18:38.913Z",
+          "localizedDescription": "Mira 默认使用浅色，可在设置中选择浅色、深色或跟随系统。iPhone 和 Mac 分别记住偏好。修复深色下切换菜单、投资总览、账本日历和批注文字看不清的问题。首页在回到前台时自动同步，手动刷新会显示结果。iPhone 请通过 SideStore 更新完整包，Mac 可在「关于 Mira」中更新。",
+          "downloadURL": "https://raw.githubusercontent.com/nidhogg1024/mimir-distribution/main/Mimir-5770338.ipa",
+          "size": 6597968,
+          "sha256": "dd657251d4fa336cbf6d243a9a861bc7e1cfd1f09f55c76c5779cbe5cc66a2aa",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "4.2.0",
           "buildVersion": "45",
           "date": "2026-12-29T11:52:02.659Z",
